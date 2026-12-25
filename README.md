@@ -26,10 +26,15 @@
 const luiz = {
   role: "Desenvolvedor Backend Júnior",
   focus: ["APIs REST", "Arquitetura de dados", "Código limpo"],
-  stack: [
-    "Node.js", "JavaScript", "TypeScript", "Python", "MySQL",
-    "MongoDB", "JWT", "Jest", "Zod", "React", "Supabase", "Lovable",
-  ],
+  stack: {
+    linguagens: ["JavaScript", "TypeScript", "Python", "Java"],
+    backend: ["Node.js", "JWT", "Zod"],
+    bancosDeDados: ["MySQL", "MongoDB", "Supabase"],
+    frontend: ["React"],
+    testes: ["Jest"],
+    infra: ["Linux", "Docker"],
+    ferramentas: ["Lovable"],
+  },
   mindset: "Autodidata, em constante evolução",
   currentGoal: "Construir aplicações escaláveis e bem estruturadas",
 };
