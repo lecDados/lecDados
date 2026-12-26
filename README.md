@@ -9,6 +9,7 @@
 </div>
 
 <br/>
+
 ## Contribuições ao longo do ano
 
 <div align="center">
