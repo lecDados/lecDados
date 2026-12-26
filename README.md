@@ -9,6 +9,13 @@
 </div>
 
 <br/>
+## Contribuições ao longo do ano
+
+<div align="center">
+<img src="https://raw.githubusercontent.com/LecDados/LecDados/output/github-contribution-grid-snake-dark.svg" width="100%"/>
+</div>
+
+<br/>
 
 ## Sobre mim
 
@@ -74,13 +81,7 @@ const luiz = {
 
 <br/>
 
-## Contribuições ao longo do ano
 
-<div align="center">
-<img src="https://raw.githubusercontent.com/LecDados/LecDados/output/github-contribution-grid-snake-dark.svg" width="100%"/>
-</div>
-
-<br/>
 
 ## Atividade recente
 
